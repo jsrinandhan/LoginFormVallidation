@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ecfdf5;
+}
+
+div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.loginform {
+    width: 320px;
+    padding: 25px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.loginform h1 {
+    text-align: center;
+    color: #059669;
+    margin-bottom: 20px;
+}
+
+.loginform label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #065f46;
+}
+
+.loginform input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #a7f3d0;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    background-color: #f0fdf4;
+    color: #064e3b;
+    outline: none;
+}
+
+.loginform input:focus {
+    border-color: #10b981;
+    box-shadow: 0 0 5px rgba(16, 185, 129, 0.5);
+}
+
+.loginform button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #10b981;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.loginform button:hover {
+    background-color: #059669;
+}
+
+.loginform button:active {
+    background-color: #047857;
+}
+
+.error {
+    color: #dc2626;
+    font-size: 12px;
+    margin-top: -10px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.succes{
+    display: flex;
+    text-align: center;
+    color: #059669;
+    font-size: 12px;
+    margin-top: -10px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.succes h1{
+    color: #059669;
+}
